@@ -26,12 +26,12 @@
     "last_session": "2026-11-03"
   },
   "last_attempt": {
-    "time": "2026-12-02T17:23:50.214066+05:30",
+    "time": "2026-12-02T18:03:17.099931+05:30",
     "result": "SUCCESS",
-    "message": "added 2026-12-02; 228 stocks; fallback 1; held 0; errors 0; promoted 2"
+    "message": "added 2026-12-02 (NSE replaced Yahoo fallback); 228 stocks; fallback 0; held 0; errors 0; promoted 0"
   },
-  "version_id": "v20261202_172350",
-  "updated_at": "2026-12-02T17:23:50.214066+05:30",
+  "version_id": "v20261202_180317",
+  "updated_at": "2026-12-02T18:03:17.099931+05:30",
   "status": "SUCCESS",
   "provider": "NSE official (daily bhavcopy + index close file); Yahoo Finance only as a marked fallback",
   "tickers": {
@@ -39,12 +39,10 @@
       "first_date": "2024-11-04",
       "last_date": "2026-12-02",
       "rows": 515,
-      "sha256": "7a0472b12f0221fc941719af79031f8dfbf98a45b6d58fbd9774c13746309da1",
+      "sha256": "d5c96f62e172e1f43d726a33baeead1501c1fff64ec50e2170d492b6a70c58b0",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -52,12 +50,10 @@
       "first_date": "2024-11-12",
       "last_date": "2026-12-02",
       "rows": 509,
-      "sha256": "502759f5655981317c02f7841fec4949878e0ae08256d5d954d53f9f8411499e",
+      "sha256": "43ebd6c0bb1f1508241d38304d595cf25c8689a1c8145c0b5f56049f6fd671f9",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -65,12 +61,10 @@
       "first_date": "2024-11-13",
       "last_date": "2026-12-02",
       "rows": 508,
-      "sha256": "02e4951aa8be25a8ce3c15f776a7cdb7683e90f2512c59f622a65db0b1fa47f1",
+      "sha256": "2f0e10f6c8893d526441caa1287b229b9e59327c390b525edc08593e9a315892",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -78,12 +72,10 @@
       "first_date": "2024-11-13",
       "last_date": "2026-12-02",
       "rows": 508,
-      "sha256": "be7d6592ab3d1377fcb92dd58b09c95b48a2f384c088be779ef621613a5a69eb",
+      "sha256": "2b7a29ceda6bc647c1a6471678042afd600a3709b4f73764ef610b2a1a91ddfc",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -91,12 +83,10 @@
       "first_date": "2024-11-14",
       "last_date": "2026-12-02",
       "rows": 507,
-      "sha256": "0bc01c374e67b7758e840838fbe0a9cd8a97768909f821200470e7114f4c4528",
+      "sha256": "33715f25dbb9b64124fce0676a0e8a0f9288cb3991ed5416d68334b93737ae9f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -104,12 +94,10 @@
       "first_date": "2024-11-22",
       "last_date": "2026-12-02",
       "rows": 503,
-      "sha256": "2429931f7367083e42019f0b912ec0a38288bfd3676ac04a82020d0c2ba413a7",
+      "sha256": "b36564c63e874ed072e92a581e4816b95c38b8f91b1b87aaaa9c0624f1232bea",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -117,12 +105,10 @@
       "first_date": "2024-11-27",
       "last_date": "2026-12-02",
       "rows": 500,
-      "sha256": "ae418059ba8b76f8da14c8636eaa4c840780de4a88a423f360c1ea3a81fb2b23",
+      "sha256": "a81f10e84c3fd08eb51c3381e42fe23d94a37573e1b2276c7ccd4abb634186a4",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -130,12 +116,10 @@
       "first_date": "2024-11-29",
       "last_date": "2026-12-02",
       "rows": 498,
-      "sha256": "ec0eccb16c6e00a532bc0abc51b865dcf86d13d41736f086d99fcc6b58ae1bc9",
+      "sha256": "25c1ba7204cbd43e86d87f2fe8864fb3f47e8d3f9d9a2323a00152ff7bbfe143",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -143,12 +127,10 @@
       "first_date": "2024-12-06",
       "last_date": "2026-12-02",
       "rows": 493,
-      "sha256": "5ecc88067ac92fe91a7a9e8ebeaacfbbdb7ece91591e59abf412ca52e2232e4e",
+      "sha256": "02e747bfd7501af36814b3b5e6cc2aafb6aa31e714df570e749147a5b4adf3ce",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -156,12 +138,10 @@
       "first_date": "2024-12-18",
       "last_date": "2026-12-02",
       "rows": 485,
-      "sha256": "719db8cea71fd66bd6f12c8f4b9b4ba619a2b5708892e0f581a9678f15010a6e",
+      "sha256": "21e005fdecd8ea8942b2c2b73a3863e74116c5b7e880d3f626328155ba8c0f19",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -169,12 +149,10 @@
       "first_date": "2024-12-18",
       "last_date": "2026-12-02",
       "rows": 485,
-      "sha256": "414cf24eff73c6add277132e50aa55afd6cefec79ae95e410da8ab643144294a",
+      "sha256": "3d41514fddefea9b4f0adaddcbaefbea221015c664c39756e71aaaa551f4d769",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -182,12 +160,10 @@
       "first_date": "2024-12-18",
       "last_date": "2026-12-02",
       "rows": 485,
-      "sha256": "1c031417218de3e63c09d67ca1103425937c71bd299ee98ca33dc1758531db3f",
+      "sha256": "da768be12d6ad1a2375bed5df01bc69a92b2fadf3fb92c3d7445a2798e9d1f9c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -195,12 +171,10 @@
       "first_date": "2024-12-19",
       "last_date": "2026-12-02",
       "rows": 484,
-      "sha256": "cdc7e0b9b911cc0d273d3ba20371a46f017f40184a907fbe934e44a6670a8226",
+      "sha256": "7e594d4cc5e623666f184af19620bb697f2b511809af1d950f33cab58e49bbfa",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -208,12 +182,10 @@
       "first_date": "2024-12-20",
       "last_date": "2026-12-02",
       "rows": 483,
-      "sha256": "31b848db7a57184a0a113c13f900a43ab675b11defaea059c5cf96978c988a13",
+      "sha256": "56776d1e5f12645108d0edc7e1b6617b83f45a571f6d721a09e8b7500fe0c2e5",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -221,12 +193,10 @@
       "first_date": "2024-12-27",
       "last_date": "2026-12-02",
       "rows": 479,
-      "sha256": "7bf9382cd5c2b5b17b691643d55d27d60bf9045bdc7f488071d2e0e0bd0f814c",
+      "sha256": "bf722ab6340b0a80802f4cd98ef8cd88aa58737771b8c379efacbbd5d5c51e3e",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -234,12 +204,10 @@
       "first_date": "2024-12-27",
       "last_date": "2026-12-02",
       "rows": 479,
-      "sha256": "0a334c7fb806a864d5ce3893fd428fbecd3cbbe71f6cef462e292d329b43373d",
+      "sha256": "80405519583a7af891cc15c46d07fa83b8f401468a30726a0296ab5c6a61b74f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -247,12 +215,10 @@
       "first_date": "2024-12-27",
       "last_date": "2026-12-02",
       "rows": 479,
-      "sha256": "bc344df4ceda2705b824da0b23d0f8b381de494374ea958dc08b032215dcd244",
+      "sha256": "97eabd61255cd390e4e2d74edfcf0f2e459da32e14a5ecce0f5fdc40b451f750",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -260,12 +226,10 @@
       "first_date": "2024-12-27",
       "last_date": "2026-12-02",
       "rows": 479,
-      "sha256": "fcf764d9ede2c261a0935b0fab42ad5c6dfab027ae8096c1910344755657e857",
+      "sha256": "19e264450d4d60f2487a10eb75ca5a83f16c47d2243b7857f4fcb0a56791ec3c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -273,12 +237,10 @@
       "first_date": "2024-12-27",
       "last_date": "2026-12-02",
       "rows": 479,
-      "sha256": "454416ed424803a7507f70c11d24b5dd2eb0dd1e28b8406d93c287c514037c80",
+      "sha256": "cd249a8fe42a1b69ea67e27773ff144af4172a23c4479f56c41ba49ebc4ed6b2",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -286,12 +248,10 @@
       "first_date": "2024-12-30",
       "last_date": "2026-12-02",
       "rows": 478,
-      "sha256": "cf1d7f8808843b9a02bcc51218fc9a5ede5bf14522bef1e0d14aff608aa1412d",
+      "sha256": "f84a5cbac4c78eae89c4572174fe2445c2c20430e4a974a4f118d9344ebfde27",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -299,12 +259,10 @@
       "first_date": "2024-12-30",
       "last_date": "2026-12-02",
       "rows": 478,
-      "sha256": "22e0a54186df48142a77948403575896cbbb48e494703ad7452148b405778437",
+      "sha256": "c526b0f222a465de4aa48bdcfb63ff171349eca55a887b97f2bb202e57c6e969",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -312,12 +270,10 @@
       "first_date": "2024-12-30",
       "last_date": "2026-12-02",
       "rows": 478,
-      "sha256": "acd99ba56ecd4558f0975b6df845ac577b9d1450241937acda33dad3d87815b3",
+      "sha256": "cb5f567a4f9098d435998f790ea7ffce198dc6006011bb2d312cc00aa1826650",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -325,12 +281,10 @@
       "first_date": "2024-12-31",
       "last_date": "2026-12-02",
       "rows": 477,
-      "sha256": "e64a8263145450f92de49b4851c73603baa8d372697261ab8675739576a67d4b",
+      "sha256": "e17579f544f8e52d0f3f0040553a0d1c00377e339ba28c593d55ed6709cb6428",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -338,12 +292,10 @@
       "first_date": "2025-01-07",
       "last_date": "2026-12-02",
       "rows": 472,
-      "sha256": "5460d3a74c76f0c2e7d4a1324865ecad6044e84533d910758725fe650dce1b7a",
+      "sha256": "3e41cd81027210901de3de001bd6cde91c21ab0bb6424710c9979b14996022e4",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -351,12 +303,10 @@
       "first_date": "2025-01-13",
       "last_date": "2026-12-02",
       "rows": 468,
-      "sha256": "3e3af3db6294e500ce87bc726079dd4646297f891708c4c1848accf04de88499",
+      "sha256": "545a2b69fa54ce7dde8de211f2d72611d929d1aa01dcfc11b7f959cae2f07c7c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -364,12 +314,10 @@
       "first_date": "2025-01-14",
       "last_date": "2026-12-02",
       "rows": 467,
-      "sha256": "10297e1df803e640fbf3a748c7be0010c98fc0ec60d8c48aa794b5677e90097f",
+      "sha256": "ffe73dfce4dda97c527578474fdd4849775dae3fbb90b78e8c76dd6e3c93cf95",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -377,12 +325,10 @@
       "first_date": "2025-01-20",
       "last_date": "2026-12-02",
       "rows": 463,
-      "sha256": "fc777196783f998bd67c8f55347079704e5a0f55e865f9307f3397b2d2ea9836",
+      "sha256": "0f0c1b5b9f35d21b6c7dbcb8076fa51a290b5171e852a07d536a949dcd86a19d",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -390,12 +336,10 @@
       "first_date": "2025-01-23",
       "last_date": "2026-12-02",
       "rows": 460,
-      "sha256": "7f387ec702ca2671c9bb45dd9914d7177b780d58b64a252c7554cfa2afa753ee",
+      "sha256": "f396b79de81ced96ca6ff8660dbe48afc14edfb413a6650f93bddef21dbc8dfe",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -403,12 +347,10 @@
       "first_date": "2025-01-29",
       "last_date": "2026-12-02",
       "rows": 456,
-      "sha256": "af3a3c972dfd68e0c4f671f6b75ef268507e191f57f53aa8a87946b64911665d",
+      "sha256": "65f64d3c0ca7f5374e74758b6502ed5946401a8d30b4d5a7921c9f0929400d74",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -416,12 +358,10 @@
       "first_date": "2025-02-04",
       "last_date": "2026-12-02",
       "rows": 451,
-      "sha256": "1b7cf4f9a561da0dc9fb033bab7b507eee8b7fa90336a18a39a8b11444edb23b",
+      "sha256": "0cbb28e1a43ead085e3fbf587af6d74fa9c3bf8ac9b0dc57d4718c2858bd7bdd",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -429,12 +369,10 @@
       "first_date": "2025-02-17",
       "last_date": "2026-12-02",
       "rows": 442,
-      "sha256": "a047280537dae1d906692d03642ac0a9aa9fb96acf3db335f536230759b0ea50",
+      "sha256": "0f85682774996558030c7bbe63fd3b17a01f90b0b131c88354a98ec7c9afe20e",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -442,12 +380,10 @@
       "first_date": "2025-02-19",
       "last_date": "2026-12-02",
       "rows": 440,
-      "sha256": "ad8ab42b2cf1b87a230bcba1417d804cbce9e12fe2c4656d71847e80b32fa53c",
+      "sha256": "5840cb091a8a6b6c512d695e79b0e0cfa8f34862acb315b21af78253d40226fb",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -455,12 +391,10 @@
       "first_date": "2025-02-24",
       "last_date": "2026-12-02",
       "rows": 437,
-      "sha256": "9e58f7263732e415b539d3ce56328ea6a529c8c6484db121bc62dd5f83a05445",
+      "sha256": "693ec67a949d81ec86628ba8399833404466feba0f0901c645a53082774dc695",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -468,12 +402,10 @@
       "first_date": "2025-05-06",
       "last_date": "2026-12-02",
       "rows": 393,
-      "sha256": "1a369fe6e32ed5b7f2f93f873206535ac6b2a6a56a475e19abe2331f22dcad69",
+      "sha256": "6bad7a9d9ac5ba1e60c988f75b4245c9ec8c2f1db5f85d0412599e7f5432b18c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -481,12 +413,10 @@
       "first_date": "2025-05-27",
       "last_date": "2026-12-02",
       "rows": 378,
-      "sha256": "52b406e5889dd67b54ca6d399609a4e9af267b3c1d882fcb568ca356f9829eef",
+      "sha256": "ae28ee94ebfe6f1147136f0f5cfe41f59e5d65a8b9db58fb8523872135582dd5",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -494,12 +424,10 @@
       "first_date": "2025-05-28",
       "last_date": "2026-12-02",
       "rows": 377,
-      "sha256": "4531342a190056cc23bdfa2d82690112a7f5d45687a1069eaa3ecb686dff3015",
+      "sha256": "b79fb9d30354a70a2820ee6cb63cf0d1d170158b0430673a4857707241449e5b",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -507,12 +435,10 @@
       "first_date": "2025-06-02",
       "last_date": "2026-12-02",
       "rows": 374,
-      "sha256": "5b426e8efcf9d1d57f3bb134de3dcda5a7cc5bcca310447982c971bd8a36fdd7",
+      "sha256": "a97e01eccf701241e5c22491f594d3519610281953b97f18574aec0f50cb17a7",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -520,12 +446,10 @@
       "first_date": "2025-06-02",
       "last_date": "2026-12-02",
       "rows": 374,
-      "sha256": "87dd5e8e628177727f3299d2fe78105137c6b641180351590bfaf14b827877d9",
+      "sha256": "6132fd47a906da3c2c1e4e2d166776dc4b73d5950122cf8ac072396bc0086a0a",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -533,12 +457,10 @@
       "first_date": "2025-06-03",
       "last_date": "2026-12-02",
       "rows": 373,
-      "sha256": "7bd8a7c8cd425bb504593b4cb70b4e6229368b433ea1a8f7e158973d917cb7e4",
+      "sha256": "0c0d281863351df73a1a6043373e8bd1c2335aaed4199853d97e7e088119ac4f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -546,12 +468,10 @@
       "first_date": "2025-06-04",
       "last_date": "2026-12-02",
       "rows": 372,
-      "sha256": "cc00e8dca0e767e02dbd895135556b7e3a6f04d2870a3d1cdeb176b3b3ee1cb9",
+      "sha256": "a97bed414f7735c5b626be7216f0644eba3895c5d22010000fad0c58aa58b9e7",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -559,12 +479,10 @@
       "first_date": "2025-06-20",
       "last_date": "2026-12-02",
       "rows": 360,
-      "sha256": "5a4b66e564d9e85e9a946966b7848cd0b45afcff60cf32d3ab9bd21c21f9a08c",
+      "sha256": "32dd23ba424111914f29e4ea9bd21390ddfec494665b726c0ea295b49c6001b4",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -572,12 +490,10 @@
       "first_date": "2025-06-25",
       "last_date": "2026-12-02",
       "rows": 357,
-      "sha256": "e51ae9c696acbde7abe4af37a270a0e26f155869d8f43e9562d35363ebe45748",
+      "sha256": "3e2e6f7068ee697104e24fd4de3e16cc63be5477272f506751bf46f161e111b7",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -585,12 +501,10 @@
       "first_date": "2025-07-01",
       "last_date": "2026-12-02",
       "rows": 353,
-      "sha256": "22ba3cd92d4322e80a44df0d568cba0ad669213626ac60f2ddd64802ceab5eee",
+      "sha256": "9d06506ee351c013189d618e2f517252be3a10a9985cfc44dbc52837449a21b1",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -598,12 +512,10 @@
       "first_date": "2025-07-01",
       "last_date": "2026-12-02",
       "rows": 353,
-      "sha256": "aea8a976b222002367de6fe5fc0da43bd98b90684f19398222ecebe283778a3b",
+      "sha256": "f74cb79e3132fd9ee9c9fc79a8255c76e767a51f44e60876e032b8793e76c8ec",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -611,12 +523,10 @@
       "first_date": "2025-07-02",
       "last_date": "2026-12-02",
       "rows": 352,
-      "sha256": "1a9cae48595d8ce7d0a4295add2d3fada39ace93cc23db3bb21940674484420d",
+      "sha256": "93b213f6507043dd1972d192f3fa35368c7d6485b0ceaf80bf23f5ad82deee01",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -624,12 +534,10 @@
       "first_date": "2025-07-02",
       "last_date": "2026-12-02",
       "rows": 352,
-      "sha256": "e9a51abf48ea551edd40bd33bbd2b3c4f565fe953f9b4a484c9ebe86c84f2a3f",
+      "sha256": "0216f40b2ca4c59855afb7e4e31595590dba89557d60d13d6f3fd158851c1d1c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -637,12 +545,10 @@
       "first_date": "2025-07-03",
       "last_date": "2026-12-02",
       "rows": 351,
-      "sha256": "e3dd43ba1f16f6edab4500d24101c59b9ec685f4bd419ec542bfdf1ce02a6f86",
+      "sha256": "293d6ad4a1b80521e95254ef8f18ad3c95ed7906e7dcc4abee447ef9db501ce6",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -650,12 +556,10 @@
       "first_date": "2025-07-09",
       "last_date": "2026-12-02",
       "rows": 347,
-      "sha256": "ac8772bc850206e0cc68ffcc7aaa2b8ff9e67bca66c75412341153e38c5fc676",
+      "sha256": "84b6667595f67d71f281b0c29c4b96a96c8ea53042faaa46767845c54c2dea1c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -663,12 +567,10 @@
       "first_date": "2025-07-14",
       "last_date": "2026-12-02",
       "rows": 344,
-      "sha256": "fc7a4ca5b9df1425086a9346d5f5054d732fc7f1e67a77e51332725d862191c6",
+      "sha256": "c32eb59dc61d6c6fc9f069035ac1baffc6511b442f33f63fed66ad9485c141d6",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -676,12 +578,10 @@
       "first_date": "2025-07-17",
       "last_date": "2026-12-02",
       "rows": 341,
-      "sha256": "da0e08d4fe5c01cb6396e87f921846727481809338a28bd9143450fcdb310423",
+      "sha256": "7d4b2f319191bc21a32b18118d4decbf0a5bc98d2ecdedad7f906b23c17fa05a",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -689,12 +589,10 @@
       "first_date": "2025-07-21",
       "last_date": "2026-12-02",
       "rows": 339,
-      "sha256": "e38bbf42e35cdcd3fb853c9bf927a2a8acbec92c542ed2f25939e215562bed5d",
+      "sha256": "8540eb2346ed89232e2c3e64a24983dc0ba19718c1a54658eeb7ad6514890b49",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -702,12 +600,10 @@
       "first_date": "2025-07-30",
       "last_date": "2026-12-02",
       "rows": 332,
-      "sha256": "0731923c1a319685ac44b117c5cd8b1077fe759962c41ebd9af40c18777d0208",
+      "sha256": "114a6dd349ad981ee6eca6b8b73b5edcef76cc0413d7d8bee529083996a0c63a",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -715,12 +611,10 @@
       "first_date": "2025-07-30",
       "last_date": "2026-12-02",
       "rows": 332,
-      "sha256": "1d2662ac3f5c25e9e0bf6e0ede69b926a5191033dfba3dcdd32911ce12de152f",
+      "sha256": "0200260ede46582d479b9e7ea992f45d29552954507f6acd185304591cbb9b25",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -728,12 +622,10 @@
       "first_date": "2025-07-31",
       "last_date": "2026-12-02",
       "rows": 331,
-      "sha256": "a38eb07edd54830aef728e2a36e332eec78de16873d3e9ad4e2978df374377cb",
+      "sha256": "f3895d47adca9b4965209cdeaede8678ede47d144c43f2412cfb6ff753ee4ccb",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -741,12 +633,10 @@
       "first_date": "2025-08-01",
       "last_date": "2026-12-02",
       "rows": 330,
-      "sha256": "863347dce8ea95b583c5525f558f3f650aa8dffa328236836bdd91ef53b05f45",
+      "sha256": "2893cc670177627dda67f931a42c4b7fb5e70a147dbc1daee02a8b8be252cbb9",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -754,12 +644,10 @@
       "first_date": "2025-08-05",
       "last_date": "2026-12-02",
       "rows": 328,
-      "sha256": "df804e784c7d46fd6be6cea28e902b8f2977ae0ecebdc369200bbd23482d3d04",
+      "sha256": "047af604bdb52c83b28f7409b4f8c4a6d7b28c8133df2ed8432ef74640cbacff",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -767,12 +655,10 @@
       "first_date": "2025-08-05",
       "last_date": "2026-12-02",
       "rows": 328,
-      "sha256": "f045f15faef17b4466900c5e0f428a640d15fd59ab6edd00081d705fa1815421",
+      "sha256": "0aee13073e918824435964bb92056bd4882f0f6f0343140177bb578a10f6d859",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -780,12 +666,10 @@
       "first_date": "2025-08-06",
       "last_date": "2026-12-02",
       "rows": 327,
-      "sha256": "1dea331c1552328e127f7a2067abf374a7a7a25a0528ce14b06a1170d62f82f5",
+      "sha256": "8f9a828da9b372ef7dbd2163c422f90209aec6208b04b66cb94ffe14aea230c6",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -793,12 +677,10 @@
       "first_date": "2025-08-06",
       "last_date": "2026-12-02",
       "rows": 327,
-      "sha256": "db1fd3c6b384164f8a1c400ff2e8578535a14b8aced6456c34ea27b232f8ff30",
+      "sha256": "6d34f44a04b8ef393b3984930f25bee7980afa81f8e98a3059ade69df394c3fc",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -806,12 +688,10 @@
       "first_date": "2025-08-12",
       "last_date": "2026-12-02",
       "rows": 323,
-      "sha256": "e021d96d5206a864420be7c3957e742c1f84b281e745b26071fe34bc388c6061",
+      "sha256": "c662dffffa8599f73c8f96d013ee4fd2e1960437c7195d2b35127a6f50d94daa",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -819,12 +699,10 @@
       "first_date": "2025-08-14",
       "last_date": "2026-12-02",
       "rows": 321,
-      "sha256": "eeb4ea015f88323a739cb7bc8bfd33c610d0fcddd363dfea3199dd938e067e7e",
+      "sha256": "dd6249a984372a6995b0bb4eda34c836007bcda9e78901157baf0edaa337d847",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -832,12 +710,10 @@
       "first_date": "2025-08-14",
       "last_date": "2026-12-02",
       "rows": 321,
-      "sha256": "5c33c703b9e6d67b416bc9d0e5266ad4a8b6c95d4b76c82138e64693f1388706",
+      "sha256": "2143dd53a8e0a16dbc1bbd9c8c4c56b890c07417d394dbba0f6cdf3121981d22",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -845,12 +721,10 @@
       "first_date": "2025-08-19",
       "last_date": "2026-12-02",
       "rows": 319,
-      "sha256": "9dd0aceb424a2146a21bb62be90e5f058d213e97582f182b3e844bcb8bb7331d",
+      "sha256": "25c2cd66371855382064b117c55c03d7f32cae8bc55933d83351514c269100fc",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -858,12 +732,10 @@
       "first_date": "2025-08-20",
       "last_date": "2026-12-02",
       "rows": 318,
-      "sha256": "281f5ecad6f5fe4ef5b69ab03b5df8bbbff3ba6300d7b25da8aba3669a116db7",
+      "sha256": "c4703671c1e7449673cd08248e09b5a73bea534b2c3f14fe9127b4ce3608fc04",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -871,12 +743,10 @@
       "first_date": "2025-08-26",
       "last_date": "2026-12-02",
       "rows": 314,
-      "sha256": "1ee8cd080da983eef0a7ea748771e470aee6fbec4db35a74ccd21bee33906348",
+      "sha256": "a9c9460a5aaa59757b421f35d22b50858e2eb222c760c93381975ff4938fbe00",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -884,12 +754,10 @@
       "first_date": "2025-08-26",
       "last_date": "2026-12-02",
       "rows": 314,
-      "sha256": "979da184fc2cd674284e91d3d4114ab9cbe9017ce88f00a1069bc08ff973f25d",
+      "sha256": "8798265d4400e415ec52cfbea75d1ef9a4ebf2f5eb047625b62b49c907bde253",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -897,12 +765,10 @@
       "first_date": "2025-08-26",
       "last_date": "2026-12-02",
       "rows": 314,
-      "sha256": "f8c49239b9efb7c502ecafe3a35c725be2b1114a59fed1f8e5d153047b279965",
+      "sha256": "668fc928911751739aec70fc4c6fac4b09d691437abf44df4eecc63005b3cb89",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -910,12 +776,10 @@
       "first_date": "2025-08-26",
       "last_date": "2026-12-02",
       "rows": 314,
-      "sha256": "c3103750545f7db721c247e308d4d8a8c70a47d8a174a03e85a742bf1f594488",
+      "sha256": "cc1269e1ff0b6a8e794ecca1fa4e9dc62db09c65c9b140b55555855d85294b17",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -923,12 +787,10 @@
       "first_date": "2025-08-28",
       "last_date": "2026-12-02",
       "rows": 313,
-      "sha256": "e0b43f0685c38cdaa4961939009150f4fd795af70878b0f791228d1c14d008bc",
+      "sha256": "2f3ac1c31a54da1aff94b575fffb07db67801e4a13c489c0e18f8e29a6b3c7fe",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -936,12 +798,10 @@
       "first_date": "2025-09-03",
       "last_date": "2026-12-02",
       "rows": 309,
-      "sha256": "262262b8d96b0ef2d363a02084d986a1ad26bd6f26c419f1f5a943fdd9db4086",
+      "sha256": "734ae21891e40ea6cc0566e3ab4bd2aa4a26e64bb865155971b7049fda9c6274",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -949,12 +809,10 @@
       "first_date": "2025-09-09",
       "last_date": "2026-12-02",
       "rows": 305,
-      "sha256": "dca00291ab4ad667a450e02c5d736efe425a708c8be1de2a889e9f06937f21dc",
+      "sha256": "1891afce1692e236c914aa8f22ebeb11f34448e7b58d24c70718d5694c603cc2",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -962,12 +820,10 @@
       "first_date": "2025-09-17",
       "last_date": "2026-12-02",
       "rows": 299,
-      "sha256": "8344ae0c155143eb4c06673707743e9d5971352889f657da3e1741296eddc6d5",
+      "sha256": "3e8c8c3d51666ed5e42a985f0ead985543cc014da7817d3741ff6eaffd77b04d",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -975,12 +831,10 @@
       "first_date": "2025-09-17",
       "last_date": "2026-12-02",
       "rows": 299,
-      "sha256": "bf956cc0322d5e950b8bdbddef04f8a3cb9c931b0f5b26fda28a0a7de1470746",
+      "sha256": "756e1c07123c5a3fee6a427cf2d7acbf1a910003cb1fd91f19bcdf603ed69536",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -988,12 +842,10 @@
       "first_date": "2025-09-17",
       "last_date": "2026-12-02",
       "rows": 299,
-      "sha256": "bb14410febacd474c509704c18e580d373e51e9eac0e8311f97a2b43aa487ec3",
+      "sha256": "14e186b5861301ade89c1b53f878f8414ab2163ae507f13610f75621c2f99be5",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1001,12 +853,10 @@
       "first_date": "2025-09-23",
       "last_date": "2026-12-02",
       "rows": 295,
-      "sha256": "ef966ae8cab07e226f3572dc9af624e229db2d921326e6593ee92d41f5eb950e",
+      "sha256": "6730de92becfafc13914db4ef461cd8c6b6ad0ab54e698a578127c337e424afa",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1014,12 +864,10 @@
       "first_date": "2025-09-24",
       "last_date": "2026-12-02",
       "rows": 294,
-      "sha256": "4b4419587be6a55ceffeb13700f78f4312f3c39aa98ad3ffcca1c744dc8a2bbd",
+      "sha256": "99c7041f56d909be4d7d6c9918f2eb8b662ff5c30b86dc37caf76ba33b6cd890",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1027,12 +875,10 @@
       "first_date": "2025-09-25",
       "last_date": "2026-12-02",
       "rows": 293,
-      "sha256": "3a2fc155dcdfa76015bb8f6f5b389c12c73f008ddc083481274df16fd8839e34",
+      "sha256": "e8fecb267f27b9759e7b443881271ebfa0ebea82b4cc73ef5f3116f602976146",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1040,12 +886,10 @@
       "first_date": "2025-09-26",
       "last_date": "2026-12-02",
       "rows": 292,
-      "sha256": "9991d5af7f97c94d1fda584fdf6155ea7315401b97d96f10d070531b2d7f0f49",
+      "sha256": "f75f61f8d6ae695c4665ffdb61cdf44c5760c043e8809faab7a1213f547bfa29",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1053,12 +897,10 @@
       "first_date": "2025-09-26",
       "last_date": "2026-12-02",
       "rows": 292,
-      "sha256": "105c8d65ba326950b328043e40865a0704bb1fc6977a77b46288e8dd49f11c5e",
+      "sha256": "d6c22d377cc90bf26c93fab7118637f97d86db85d1949c0934e532c1f7d22239",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1066,12 +908,10 @@
       "first_date": "2025-09-29",
       "last_date": "2026-12-02",
       "rows": 291,
-      "sha256": "32a722f274d0274d246dc4cc98c7f5a288bd1eb8dfafd7654b02cdb4c66995a1",
+      "sha256": "638ba6b1bbf5f9dbee24f17ce7ee5e66712e7a7b03d63f1021a5136831f0daee",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1079,12 +919,10 @@
       "first_date": "2025-09-29",
       "last_date": "2026-12-02",
       "rows": 291,
-      "sha256": "30041c316c96814829188331a2e0ae865fe8cb6b80d35bd0ebde258d3bf5ece4",
+      "sha256": "e19f8fa93e1e1902a7feb643336e8b3d11e3ba619cb6096a5ca6cba0a672e130",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1092,12 +930,10 @@
       "first_date": "2025-09-30",
       "last_date": "2026-12-02",
       "rows": 290,
-      "sha256": "e6e0525d5d2276118fdbbfc6a244191f6641c60eb33acff9484ce9f6e63bfe78",
+      "sha256": "a71803a64caa87b66bc7d32c3e2025bb43c57b40ab56b9dbabb1b558a91dca6d",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1105,12 +941,10 @@
       "first_date": "2025-09-30",
       "last_date": "2026-12-02",
       "rows": 290,
-      "sha256": "b1870341a9633a5cf8613fd908fa06c485332931dd07d4efcc6a933cda6b5b3d",
+      "sha256": "8a54cf3f4f17f8a9cbefaab13103a1138fa8ab50f384c27385d083c9e1f36abc",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1118,12 +952,10 @@
       "first_date": "2025-09-30",
       "last_date": "2026-12-02",
       "rows": 290,
-      "sha256": "4fc1f398324b523d3f7bcede2d23cf0477a38d3356b50bdd67bf45050fe5269b",
+      "sha256": "7f8c231935b587f7c8c0ec47da787ce1892c88fe60d820acb71a070fc85aa606",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1131,12 +963,10 @@
       "first_date": "2025-09-30",
       "last_date": "2026-12-02",
       "rows": 290,
-      "sha256": "c4d49d86f8c26cb88bc76cb77cd2611f4d56ddb81db59e32d87d65641d4860d1",
+      "sha256": "db63ae38472433510610aeac61a447ced805b86abc20cf67f37c3fb9637876ec",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1144,12 +974,10 @@
       "first_date": "2025-10-01",
       "last_date": "2026-12-02",
       "rows": 289,
-      "sha256": "c223a1b9b878ee022e34ddf3eade07068f41cb68ebf3e200d2303fb950919414",
+      "sha256": "c447a4084ea3164a18f94e1c9edf018c74164fa688819596249109f36790fe25",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1157,12 +985,10 @@
       "first_date": "2025-10-01",
       "last_date": "2026-12-02",
       "rows": 289,
-      "sha256": "6aa2d34f96f950970f473556eda57aaab48297a72ae05a58fb59829e36757c7b",
+      "sha256": "816c2cecdecc8bb1b9d61935eedfaa72a363e2d7585e1f7376e7182ba8d69395",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1170,12 +996,10 @@
       "first_date": "2025-10-01",
       "last_date": "2026-12-02",
       "rows": 289,
-      "sha256": "d68ac276930315dce3675fefc6e9b7a557869be182b0064717d2c82c0c61257c",
+      "sha256": "f045e0826e1a07b744efc105c4f83c7704656e3cc35f8b71f71cf6857f9b990f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1183,12 +1007,10 @@
       "first_date": "2025-10-03",
       "last_date": "2026-12-02",
       "rows": 288,
-      "sha256": "608fe9668eebe4c197fdf67f0b342776658d69f2304a41039ddc2ee9e309e195",
+      "sha256": "62ec1e346c1d6df0d053cdfdb8db21319692a61ef6e9201cebebc427c2ddbcee",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1196,12 +1018,10 @@
       "first_date": "2025-10-03",
       "last_date": "2026-12-02",
       "rows": 288,
-      "sha256": "b3192d91a03396b06154fdd32ea8d2829ef21deff6ee43096bac6830bb6ccc3d",
+      "sha256": "effd90ab26c62bf5698f09debddda2327c7c94236cfc968aacea8d6ce9d1ab59",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1209,12 +1029,10 @@
       "first_date": "2025-10-06",
       "last_date": "2026-12-02",
       "rows": 287,
-      "sha256": "d218685e23288d65946f848acb717c62be53ff6c1f18bed059a734abbfa9d93d",
+      "sha256": "d34003944051119679000e45fb0d2e3c316412212e7bb7555e97e599e1363998",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1222,12 +1040,10 @@
       "first_date": "2025-10-07",
       "last_date": "2026-12-02",
       "rows": 286,
-      "sha256": "34e4245fc3f5456602c53b76e8bf19997c7e652d0142f49e8587dc136bff3fc1",
+      "sha256": "f85ac3d942fe2ac6149783a5bbc1c456813be9e368f39ceee983e78cff8aab7d",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1235,12 +1051,10 @@
       "first_date": "2025-10-07",
       "last_date": "2026-12-02",
       "rows": 286,
-      "sha256": "50827feabfd59c74fa40e4e1b5e557eb7b29882f74b1905968cce777577ae948",
+      "sha256": "e4b770176e2780cca9d55fb5795aa52c81f93915509e21c7d2c0aea5393aff70",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1248,12 +1062,10 @@
       "first_date": "2025-10-08",
       "last_date": "2026-12-02",
       "rows": 285,
-      "sha256": "e20d2bdf18de20dcd6016505fb6a33109898f0a0758d9927c184f2cd5567c475",
+      "sha256": "2df07897a1b59b4054dca6276e618f6ff32f3142d8ac650c917fe5c080840ecb",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1261,12 +1073,10 @@
       "first_date": "2025-10-08",
       "last_date": "2026-12-02",
       "rows": 285,
-      "sha256": "74fc59b391099be88fdc482ee8ee8bdcbc29eaa848d4f7398c3ff506b807c117",
+      "sha256": "7c4feb5cfc465836e11ac284cdb51e8cda2313d8574443847bd9571fea98f5a5",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1274,12 +1084,10 @@
       "first_date": "2025-10-10",
       "last_date": "2026-12-02",
       "rows": 283,
-      "sha256": "3c09b1122aa9e50aa83f1fbfc4c310bac1d013ef75e5bf2a092596f3e32c8bcc",
+      "sha256": "23020d2d03455fb39d3c412940846226968a897a7feffaca4c415185976c0e37",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1287,12 +1095,10 @@
       "first_date": "2025-10-13",
       "last_date": "2026-12-02",
       "rows": 282,
-      "sha256": "bca03b96c3829279f20ae06fec44dd28b79c927e45c9a153b58a65a7a10a367d",
+      "sha256": "594590a20655b3e0cc515a5a5b7b420c2bcfe0007e1e4394e255fae7b8e6c00b",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1300,12 +1106,10 @@
       "first_date": "2025-10-14",
       "last_date": "2026-12-02",
       "rows": 281,
-      "sha256": "2a21a33e8f4549e464d9c46d5d09bc37ab889d3bfcc55273e8e7029f59531a1d",
+      "sha256": "9125825b436643aa901250b12620e0d5b1615b0d760d5a158a2933eb704063ad",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1313,12 +1117,10 @@
       "first_date": "2025-10-16",
       "last_date": "2026-12-02",
       "rows": 279,
-      "sha256": "1d2f3352e01f8935104dcaefc1f91dd7c73dd8977d5051e50b4f8d58c715c938",
+      "sha256": "cbdc2073b26114d536ea01bdbb1e8258bfff9479f427440886b6f4a98c893a95",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1326,12 +1128,10 @@
       "first_date": "2025-10-16",
       "last_date": "2026-12-02",
       "rows": 279,
-      "sha256": "52fee6cd00cacf4132d1190b37087a8f1b06cfc307ce8ad1a710ddd84c64a071",
+      "sha256": "1473a409dcc72ee4263b7a9cf596545f254625652770487e361392d20919c9df",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1339,12 +1139,10 @@
       "first_date": "2025-10-17",
       "last_date": "2026-12-02",
       "rows": 278,
-      "sha256": "35fa129c4a8b2d8d987feac2d02e7c61d951e1c59daf682b9e3ca8f5eea1a6f8",
+      "sha256": "3152ddc30f071ae16c38205ab64eede7993b6845f19eae5dd5dcd379eed7d2cd",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1352,12 +1150,10 @@
       "first_date": "2025-10-24",
       "last_date": "2026-12-02",
       "rows": 274,
-      "sha256": "8238278bef91f37097608b730c443939773be6423d3eda120af510148937005a",
+      "sha256": "f3acdd713d2907ff85a653e65caeb06888afef6a03aa1a399f5dbd74681d8979",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1365,12 +1161,10 @@
       "first_date": "2025-11-06",
       "last_date": "2026-12-02",
       "rows": 266,
-      "sha256": "cf6181755e42dea90c13bc01f13cb834f071c677720582a169f14c4d6c7c94bf",
+      "sha256": "8e88849ee278f0fcbe7e4b784b8af28525216112d44911ea05ba31468c6b010d",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1378,12 +1172,10 @@
       "first_date": "2025-11-07",
       "last_date": "2026-12-02",
       "rows": 265,
-      "sha256": "77c3c71e2eb752c762de2905278a7b6e6950ed28e53daa6cf78c05eaea193061",
+      "sha256": "72ff5965ebbabdcc94f1af15665e1d1d6da5d55d88aa98472cca46a1a88b5b1a",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1391,12 +1183,10 @@
       "first_date": "2025-11-10",
       "last_date": "2026-12-02",
       "rows": 264,
-      "sha256": "99208f0381103669344b05d8e49609fda858ac7651b949c711fc6b2b23d704ba",
+      "sha256": "8ea0a64596f2f08d671e8979ad411e66eef10eded1a2d608b799d313d10179f1",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1404,12 +1194,10 @@
       "first_date": "2025-11-12",
       "last_date": "2026-12-02",
       "rows": 262,
-      "sha256": "2354572b7a02d83e30a296eb2d68590a80ebd5a92439b8a8da270f46767129fd",
+      "sha256": "3880d0653922b3ac9c4baac33f008376ff280eded7de158d9c8e637aa645a8ad",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1417,12 +1205,10 @@
       "first_date": "2025-11-14",
       "last_date": "2026-12-02",
       "rows": 260,
-      "sha256": "29b27c781e6af917c7b9754b9ebf4fd9ba55d294316bd01e6084ba897e2dc5f0",
+      "sha256": "44e7289318d8ffe738dca17169854876e3c434d14eb57c0c76a76e00bf62e2b2",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1430,12 +1216,10 @@
       "first_date": "2025-11-18",
       "last_date": "2026-12-02",
       "rows": 258,
-      "sha256": "33f55d27c850d3ed1a632a9c9300c2182925f593c743dfa910fcc96bd99446aa",
+      "sha256": "5f85b44143b9364ae1cad0c22dca94d5eefcff52d77e48cfecf21d9427f6e838",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1443,12 +1227,10 @@
       "first_date": "2025-11-18",
       "last_date": "2026-12-02",
       "rows": 258,
-      "sha256": "39bfbb103eae8ae7581d873181b40ac5f9acc98c765ebe025cdb2b31d654b7ef",
+      "sha256": "6b31724b8be76ba97c20e33296de0865151a1582b70ff1feec943fa278c7bc58",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1456,12 +1238,10 @@
       "first_date": "2025-11-19",
       "last_date": "2026-12-02",
       "rows": 257,
-      "sha256": "5b5884828d0022798ea74a4022012d65c313c9613737b41e598039de6aaf7e02",
+      "sha256": "936a9f281e53002ac2a689264b07467ea6744dcb306ccce1b51784d4f155ac5e",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1469,12 +1249,10 @@
       "first_date": "2025-11-20",
       "last_date": "2026-12-02",
       "rows": 256,
-      "sha256": "ba20c88fbb8d5103a9f136d9350f70b03af205e6959a6317f950e5fc6b053c69",
+      "sha256": "6bcc137bb48900628a38d101398ca62cd528d73e0436e8c3ab246576516eb742",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1482,12 +1260,10 @@
       "first_date": "2025-11-21",
       "last_date": "2026-12-02",
       "rows": 255,
-      "sha256": "e4999aca808f658d71b27cbbae4c9aa344ec152496c8b56b3e91bbfadd719a88",
+      "sha256": "afd75d0a76a7b4837c01063b241b411d86b2e156e84ee8a6877cc9248243d359",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1495,12 +1271,10 @@
       "first_date": "2025-11-26",
       "last_date": "2026-12-02",
       "rows": 252,
-      "sha256": "84342667360ef7695d2b8c2eef18fdc03b78fde82280c2ca872718fcf0f2ae1e",
+      "sha256": "c66a0383324982f6d280e7b8ad8849531736755345bca16f3b8c7017722d3f4c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1508,12 +1282,10 @@
       "first_date": "2025-11-28",
       "last_date": "2026-12-02",
       "rows": 250,
-      "sha256": "36059ec12f028c3f1a0a1c6f86ba4936a6a9aa9de22432ff9a63695e52dc2cea",
+      "sha256": "a8c085dd3b4fdedf3813de02fd7ae130cba941eff9bad842c1ffbde29f33c1ec",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1521,12 +1293,10 @@
       "first_date": "2025-12-10",
       "last_date": "2026-12-02",
       "rows": 242,
-      "sha256": "4f35c4c97cb08265ed2d2e698add35a431b670aa9b8896d61a583ab8a9cbc8fa",
+      "sha256": "979e9dbe5b26b177c3f012cdcf512d8b90bde99ca1559bc4cfd23f38f25da9db",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1534,12 +1304,10 @@
       "first_date": "2025-12-10",
       "last_date": "2026-12-02",
       "rows": 242,
-      "sha256": "f842e11334488c8fb4a20d26488dbcab53ad389d3b5803b8893d7a04f8f445bd",
+      "sha256": "552e7da9adaaf8b2e5ba7baa1518af7046ec35e12de92e9310b4dfcad332b80f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1547,12 +1315,10 @@
       "first_date": "2025-12-10",
       "last_date": "2026-12-02",
       "rows": 242,
-      "sha256": "f40096c510861ebfa41031ea4c3c1951991b6c90d6c48b580cc7119442c6534e",
+      "sha256": "154333616e1034c03e51189a927296d23b6f7fe3a5f523710e5c3c2e8c30dec7",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1560,12 +1326,10 @@
       "first_date": "2025-12-15",
       "last_date": "2026-12-02",
       "rows": 239,
-      "sha256": "8b316fb7004f2bb24fe209dd2018b5ed32b76b0f79a1a311e3313c31d314d23d",
+      "sha256": "305f306bb29cd0967d999e7b482b4b25dc6736e3e33f1d84a5117a62329559fe",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1573,12 +1337,10 @@
       "first_date": "2025-12-15",
       "last_date": "2026-12-02",
       "rows": 239,
-      "sha256": "f44e858514f50fe0ea1c133090360bb5eb587660c76212bf8f228133d7e0e145",
+      "sha256": "a9f25e2ba60ffda2288f3fb0ba485b25a1fa96c0f18d0da528d9379709d35e42",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1586,12 +1348,10 @@
       "first_date": "2025-12-17",
       "last_date": "2026-12-02",
       "rows": 237,
-      "sha256": "cc3e8abee8de4f6ebbac99d2044876674c3ce77a094a360a0ea3adb734f1ea2f",
+      "sha256": "b357c840d5e283fda24eb2634077ea064a202cc4e4fcf2c252c1ddc0ee4cd441",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1599,12 +1359,10 @@
       "first_date": "2025-12-17",
       "last_date": "2026-12-02",
       "rows": 237,
-      "sha256": "b646f7ca8e394fd3827260f921f4349173f3919c040e3ddc87276af23d18b493",
+      "sha256": "30032a79f0f923bb19ec17913c11969998bf20df2bf329d7a8ada9900391b244",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1612,12 +1370,10 @@
       "first_date": "2025-12-19",
       "last_date": "2026-12-02",
       "rows": 235,
-      "sha256": "11e6a24342cb9e999ded425eba9ea0c5a7feb47510948720f8976e737b725596",
+      "sha256": "d8e6eba940a1b1c46c864c511791e6b4733d41c276830385c5568242e2a83adb",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1625,12 +1381,10 @@
       "first_date": "2025-12-23",
       "last_date": "2026-12-02",
       "rows": 233,
-      "sha256": "4e6f5de159ef9c3736145f8fd322e7727ecd9bd10986742e04449c143f3d9387",
+      "sha256": "95b134416738b05c227c5ce33f30b17c16b1c3c26173f162824a6ff218665732",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1638,12 +1392,10 @@
       "first_date": "2025-12-30",
       "last_date": "2026-12-02",
       "rows": 229,
-      "sha256": "3c20c242d7d50ab7bb28122ea3bf60e71e7212e2e85e9f35de1bf59067de0f9f",
+      "sha256": "b6bc7123c59bd1b0afd4e1c4959114ef79f5c94b4f83d612013c83df448ed963",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1651,12 +1403,10 @@
       "first_date": "2026-01-19",
       "last_date": "2026-12-02",
       "rows": 216,
-      "sha256": "d7b6645ec012d616a459a08b849434335435df00e25f71243007ae5b3b85250f",
+      "sha256": "e98a0db198bda245c4d773498e97909f375b8825d59b0761443291fff7c61ab3",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1664,12 +1414,10 @@
       "first_date": "2026-01-21",
       "last_date": "2026-12-02",
       "rows": 214,
-      "sha256": "27130d220d962faf500f05c47bd51ad0519c30b58eb34be50d5d262b852e53e3",
+      "sha256": "762cb44bde8fcde75e854285211e6de55af3a0404f55b6d109551a0e4ed43bc2",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1677,12 +1425,10 @@
       "first_date": "2026-01-28",
       "last_date": "2026-12-02",
       "rows": 210,
-      "sha256": "6f1857e23ff368b73b92e2cb4450a2562ada2f7343b220b5cffe913815057a4f",
+      "sha256": "db6b368108b188f6a79569e055741d9cb003f60d5e2e55365ef9ae7caaa6e8a8",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1690,12 +1436,10 @@
       "first_date": "2026-02-16",
       "last_date": "2026-12-02",
       "rows": 196,
-      "sha256": "ac3fd17ba87ce0c53a95961d8ab98300acb373866fe47e42b9dfc448e62e99b8",
+      "sha256": "28c8b6e642cf502623fee1a5bcacc526895cb3baf849bc175b52d04e3b26e34d",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1703,12 +1447,10 @@
       "first_date": "2026-02-16",
       "last_date": "2026-12-02",
       "rows": 196,
-      "sha256": "544d20d696ef2aa9c57c7e63ed74659caa1e9b51182de9f7ff4ff3724dfc3d44",
+      "sha256": "f4cedb607b53078ca601de44f63261f0d73f2618cf6420ef4a4ad80f6a2c4e3f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1716,12 +1458,10 @@
       "first_date": "2026-02-27",
       "last_date": "2026-12-02",
       "rows": 187,
-      "sha256": "690c0df323943e55bbb80851b21133c39bf7b4a369d5c8bb4fad33566f0b1563",
+      "sha256": "c8fe8fca95e5d244756ba03c0672202e5383c1f216af0780d0f38b7f8f7454b0",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1729,12 +1469,10 @@
       "first_date": "2026-03-02",
       "last_date": "2026-12-02",
       "rows": 186,
-      "sha256": "9b35f811028450e98f9efa53ce901b83693b838b076b5c2fd9b64ef45c0b9043",
+      "sha256": "fb4114d320bd051879eb2cb5acb23a9e9be14fcc396edb14a3c3af6f7a7db0e1",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1742,12 +1480,10 @@
       "first_date": "2026-03-02",
       "last_date": "2026-12-02",
       "rows": 186,
-      "sha256": "f37d2386fe85f6b81e4c4ecb7a9d0c32c5aaf202e08e146579994b8c0eea3628",
+      "sha256": "87291b3f3fa1030cf60c6217dded0889bf70811c6be267b0418691957b31a7d9",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1755,12 +1491,10 @@
       "first_date": "2026-03-04",
       "last_date": "2026-12-02",
       "rows": 185,
-      "sha256": "ef74761963c63078b5d75886b7afe6ecc1714a5335c1cb3257c0cf7dfbe5e3cf",
+      "sha256": "0e70e5751151a72b7e480fa709ccc206e236db6da48ea8eb1f389232dac62d38",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1768,12 +1502,10 @@
       "first_date": "2026-03-05",
       "last_date": "2026-12-02",
       "rows": 184,
-      "sha256": "ae6319c11868b0930b643db96f0b392ca118d25fc283613038d300d665521cf4",
+      "sha256": "78d39d756b201fd4b7a171265b5af57c708d47598a89370400f6b77f3fc45ba1",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1781,12 +1513,10 @@
       "first_date": "2026-03-11",
       "last_date": "2026-12-02",
       "rows": 180,
-      "sha256": "deaab17473105a04bbb0edcb0fe53483d4810e9e1436774fe9649eeb53eb9ca9",
+      "sha256": "9de22453497b89a9c3ad9f9ec7d0bc937b175668e5c0bbd7d921fc1cd4c3d90f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1794,12 +1524,10 @@
       "first_date": "2026-03-19",
       "last_date": "2026-12-02",
       "rows": 174,
-      "sha256": "4915578ff9775fc4f8f9f8e8a4e1d893cbb64387cc8c4fa2c42fb6d116c2ff17",
+      "sha256": "5df30506c8657fb310d774b3ba82852a514a5feb1e77468a9ebc8e6e3934ec3e",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1807,12 +1535,10 @@
       "first_date": "2026-03-23",
       "last_date": "2026-12-02",
       "rows": 172,
-      "sha256": "e843ba000c314820ec94669e22028d35848b163cae4afd2ee7aa7bc53b2537cb",
+      "sha256": "ab121bbae0bc737ab6ead6f4d5cb399cfb2ea4d11b4e2b3cdd3194f28c9bdd06",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1820,12 +1546,10 @@
       "first_date": "2026-03-24",
       "last_date": "2026-12-02",
       "rows": 171,
-      "sha256": "bdf9b1addc04a32ec86a213b080471a59720c2c59183d770ab04af0ffd151e73",
+      "sha256": "1faa1fdb57e21ae7b1e9c87c32e34934c18b78cc52243d2dc179b2aafb8ad6b8",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1833,12 +1557,10 @@
       "first_date": "2026-03-30",
       "last_date": "2026-12-02",
       "rows": 168,
-      "sha256": "51f6ec67bbf02692b096f3a720294457c0a1bf1f3590a2c56f3fda71e202cee2",
+      "sha256": "19dd3e3acb5e136a6ee2e4a86e8f698bca50be4247a7a75f3d6fd6d6c3c73a32",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1846,12 +1568,10 @@
       "first_date": "2026-04-02",
       "last_date": "2026-12-02",
       "rows": 166,
-      "sha256": "cf7a6145ab757198775653b758feae838b3773108ac352202bb7ad300539edcb",
+      "sha256": "40abc4d2382d63e37e3816012339ca4876d75302956d51bc938cccd486f29f58",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1859,12 +1579,10 @@
       "first_date": "2026-04-02",
       "last_date": "2026-12-02",
       "rows": 166,
-      "sha256": "d8ed0b296bacbb210f1548fcd5ce31e3c22f3c0bd9f0def2dc2853c9dba27716",
+      "sha256": "393a9ac90be790c8f01cd7dfe3b310b4ef6b3ac08572d1dbfda33dbba67e15e2",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1872,12 +1590,10 @@
       "first_date": "2026-04-02",
       "last_date": "2026-12-02",
       "rows": 166,
-      "sha256": "1616fe7801c317711fdff3669f9d6ce28dcc66033bb8ca9408c5b48b942aaf8c",
+      "sha256": "8e0e1b11ac212aaa01de5a6f72ceb7b87242f34e862e4560335deb28979ca417",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1885,12 +1601,10 @@
       "first_date": "2026-04-17",
       "last_date": "2026-12-02",
       "rows": 157,
-      "sha256": "0122bf13211f38a20a461041e1a97ceeebf749d0d7b29f4e7631e356bbf6b369",
+      "sha256": "04ea433486ddc83cd526770067a8392d3e7f46339779083637ff056e6a7e3e8c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1898,12 +1612,10 @@
       "first_date": "2026-05-08",
       "last_date": "2026-12-02",
       "rows": 143,
-      "sha256": "c498902be09c6dddf37b62c08b686e7b819826162e197fcfc3b20ab5d21c1fcd",
+      "sha256": "a85737e5e82763974e9f60c21ca72e88106881f22bbf008ffb5904b7c0206534",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1911,12 +1623,10 @@
       "first_date": "2026-06-10",
       "last_date": "2026-12-02",
       "rows": 121,
-      "sha256": "34e2e340150f56f3feb98cd3eca3d9de0ff11ab98c6be38e58cc31a1f54c2897",
+      "sha256": "196d72d1955a417fc2ae31c5e64153f1d563ceab648e82dc472ba7e4692637e4",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1924,12 +1634,10 @@
       "first_date": "2026-06-12",
       "last_date": "2026-12-02",
       "rows": 119,
-      "sha256": "a21af82af141056e583bec7cf56399f5928e508b6039812774dca081e3a6ad8e",
+      "sha256": "c5bb32b13df26cc289d5894862dafa002f918d7e438df295ff96b712251204a9",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1937,12 +1645,10 @@
       "first_date": "2026-06-29",
       "last_date": "2026-12-02",
       "rows": 109,
-      "sha256": "19572be15d5e0da5202e0b6c099527593541bac3164647bd57b196d2549cec5f",
+      "sha256": "68f536fb2a55f48ffe117f6cf136376ad0e197cd3f38fe1eb28007658f40f968",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1950,12 +1656,10 @@
       "first_date": "2026-07-01",
       "last_date": "2026-12-02",
       "rows": 107,
-      "sha256": "93b885966aad5897e95be7844423ef97e473646a6255cf9853c12e3aeec2888f",
+      "sha256": "9fab1815166f031cdd0c37033178b4a72db7977de851aadabd640856fa551b4d",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1963,12 +1667,10 @@
       "first_date": "2026-07-01",
       "last_date": "2026-12-02",
       "rows": 107,
-      "sha256": "e6c7947af74c35765df51261f2614232924ba9b6e82c1e4c574eccbb8615ffc6",
+      "sha256": "86c8b9cbaad5e3c42dcc250af458ea0b4d1b2444f23198a05dc8eb7c2e8921b7",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1976,12 +1678,10 @@
       "first_date": "2026-07-02",
       "last_date": "2026-12-02",
       "rows": 106,
-      "sha256": "fb7f9c799c61c0b82e3cf5c28b640fea9e2f5306d65e789e9728da8cf1dfdfef",
+      "sha256": "e926fd6b7320d02f9d88ac2bcccac74fa9557549a227d2a92e1522ba285b8117",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -1989,12 +1689,10 @@
       "first_date": "2026-07-06",
       "last_date": "2026-12-02",
       "rows": 104,
-      "sha256": "5824b1fc55e86161baa916a767d4fb42314c338b630ecda9788d4792c641ce6f",
+      "sha256": "5071fbbee11c3cc3a7d8c184073c169cab976767302ce1e066ce1d0b837531a4",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2002,12 +1700,10 @@
       "first_date": "2026-07-08",
       "last_date": "2026-12-02",
       "rows": 102,
-      "sha256": "1b6fb622bb5701184c69bee3c8d46515f0f7520139feadf5f4e30419a040221e",
+      "sha256": "403f64ce2b0e3d442f1330dd08c1f08cb8992bc585563c71e7c9118fe77c152e",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2015,12 +1711,10 @@
       "first_date": "2026-07-15",
       "last_date": "2026-12-02",
       "rows": 97,
-      "sha256": "41072d94e1407775031b4e08143beb7c69502fb8a73029f96c20229a41fc636d",
+      "sha256": "9776d5f59c5745db80ba8447f2255eaa09f997e8f24830c954473359511deb7f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2028,12 +1722,10 @@
       "first_date": "2026-07-16",
       "last_date": "2026-12-02",
       "rows": 96,
-      "sha256": "118e2a96daa114177ba55a90e230420b3e566d9adf5e231c64ba303459298b59",
+      "sha256": "4815e5c9fdd731341a1e1f800dd3773a9fa2335a8a424e83defac87ab6a2cd94",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2041,12 +1733,10 @@
       "first_date": "2026-07-21",
       "last_date": "2026-12-02",
       "rows": 93,
-      "sha256": "9d8ed81f728bc40746d0c3212357f9e79ebdd3815895280088d7f28557112713",
+      "sha256": "0050ec61f62205a554c33934e57ab3a762290c4638a80c07d224134db12817a3",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2054,12 +1744,10 @@
       "first_date": "2026-07-21",
       "last_date": "2026-12-02",
       "rows": 93,
-      "sha256": "630bb171a8fac1b8fbc857f610650ebeac40199caf97b06c6f58db0736b34875",
+      "sha256": "bc2f9d9913205dc14841ddecc5ad2948f6432ee75f12e6e96d4f7b8d3157754f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2067,12 +1755,10 @@
       "first_date": "2026-07-24",
       "last_date": "2026-12-02",
       "rows": 90,
-      "sha256": "a68c87fcb8c67d4f407c29f4cffe21aa0508ebbffd7edf4e5b405b48d2baf1aa",
+      "sha256": "3ca2d98a4abdffc668bfeb63316b280371b4604c17f512287035b1a3c8fbd074",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2080,12 +1766,10 @@
       "first_date": "2026-07-30",
       "last_date": "2026-12-02",
       "rows": 86,
-      "sha256": "3a1d9b541b2e77e258dfc436cc23719c4d8ce32a87c4630f2ac3000ac2ac2160",
+      "sha256": "bf87e2310582e86ddd083eeef6b9836ccccff77b18774db05544a13df04c7a8a",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2093,12 +1777,10 @@
       "first_date": "2026-07-30",
       "last_date": "2026-12-02",
       "rows": 86,
-      "sha256": "a03428395bd7b0db067ccab6e44391ca9ac5596ce637cd5a9e2a974c5be28714",
+      "sha256": "7fedb6c0f9aa5bca845845a66f4b349036a11f80398bdee7b82166ed616838ba",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2106,12 +1788,10 @@
       "first_date": "2026-07-30",
       "last_date": "2026-12-02",
       "rows": 86,
-      "sha256": "47a3c2d3b51fab740875ecb1ebab9046ca6839a3e8cb7328f498c994d7df18bb",
+      "sha256": "3b7c1782d706f7b74116d05146ecd2fe82b5dbb595efc31039e6ee0c81ce1c07",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2119,12 +1799,10 @@
       "first_date": "2026-08-05",
       "last_date": "2026-12-02",
       "rows": 82,
-      "sha256": "698ae14078a987f1fa88bef1a44c7811a0134934ea158bb2d3e6d40b9dea9401",
+      "sha256": "0970f59f79b80da7b27958d6a35c0e814dab67748897758280f62a7b3b773cca",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2132,12 +1810,10 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-02",
       "rows": 81,
-      "sha256": "e91fef48f56289041ed2b374971c1ab0543c649057469510a8874ab237ac40be",
+      "sha256": "a6314699057d8ff1580688e2d34058f461335f5de5fd4e9182e477754e244e5c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2145,12 +1821,10 @@
       "first_date": "2026-08-06",
       "last_date": "2026-12-02",
       "rows": 81,
-      "sha256": "bf1ec6512e6c287d136df52eeb9244bd7379cc2ce1d35d58118f519401a50db8",
+      "sha256": "5fd8ccb42162a834b6f8993c709055aaa6ce5e2d138a66d329171cbc712e568f",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2158,12 +1832,10 @@
       "first_date": "2026-08-12",
       "last_date": "2026-12-02",
       "rows": 77,
-      "sha256": "bd2deebe5cc2b51f5be934ccbf54ce8d513845042c4fff2bd926dddba7906fc8",
+      "sha256": "f8adbb1f0dd79620cf9cb467d2d99bc9150c3ae91c9e99f42c518f1919c83aea",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2171,12 +1843,10 @@
       "first_date": "2026-08-14",
       "last_date": "2026-12-02",
       "rows": 75,
-      "sha256": "946f56e93dbfaed9568edb09c9c6a80ec3c32bedf28cdd673b8c3abd70bb61cb",
+      "sha256": "c9e7fe2c46686c1ec3f199a6cc8816601a1a31b5f1c573bb838eb3ddf0d050f2",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2184,12 +1854,10 @@
       "first_date": "2026-08-14",
       "last_date": "2026-12-02",
       "rows": 75,
-      "sha256": "6bf4524b212a3b1217b172246ff5ccf8230820cb5f62c8da8a4fa4d26828a0cc",
+      "sha256": "17116db124ff8a301bb0c126516f27fa82d615d1a038e49ec994ea475f62e90c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2197,12 +1865,10 @@
       "first_date": "2026-08-17",
       "last_date": "2026-12-02",
       "rows": 74,
-      "sha256": "ddabcc1e3fb4807cd222f93af7e64252a2a1583acbba891b4e94ca82a428c8e8",
+      "sha256": "c1125fc8d05298e37bd01e7af02fd976a3e71cff4489bf8387f0a8c685e98e59",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2210,12 +1876,10 @@
       "first_date": "2026-08-17",
       "last_date": "2026-12-02",
       "rows": 74,
-      "sha256": "6ef6975f1c0554bce836629a93213a502d3c31bc2b28a6ba038b31e19e773e1e",
+      "sha256": "3e18bc37448022f2f144b7d77496043c53e7c4fba9f72c3dbb6e53abc7a5664c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2223,12 +1887,10 @@
       "first_date": "2026-08-18",
       "last_date": "2026-12-02",
       "rows": 73,
-      "sha256": "5e72945854a56cb79f2dee6a3b776026b1e36ced9f8e4272c0aef0d96e1b6666",
+      "sha256": "4975b2023d321c8a7f89db3cf81d68db520588053200c7edccf350e6e22f8c13",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2236,12 +1898,10 @@
       "first_date": "2026-08-19",
       "last_date": "2026-12-02",
       "rows": 72,
-      "sha256": "5943877bd9dd1728ec7d8b28d120076e8fa344fda3576f2a13679f30781a765c",
+      "sha256": "6b5f991c3c83b1b298381b69aaecc9f0fe9c362a323cc55051085b25811c6df9",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2249,12 +1909,10 @@
       "first_date": "2026-08-19",
       "last_date": "2026-12-02",
       "rows": 72,
-      "sha256": "272c0e996cb89db8e213a061c1c33945969f6706f16ff66eb521c161eafb9bd0",
+      "sha256": "3d6c971acf701c48023904ab22e370f1f072a622523fb592f6bbe51d39d35e11",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2262,12 +1920,10 @@
       "first_date": "2026-08-24",
       "last_date": "2026-12-02",
       "rows": 69,
-      "sha256": "d0be305581c87befd324dd782c58b24dc62999b86b192836669de1ad8a3c6225",
+      "sha256": "a18435f14661e3c9e707f62ac5e65635efd1036b86295a6e1c8dca3e80311479",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2275,12 +1931,10 @@
       "first_date": "2026-08-24",
       "last_date": "2026-12-02",
       "rows": 69,
-      "sha256": "69c29e1ecb88f220978398bab977f130134880ed672d4d0d584d87eeea605517",
+      "sha256": "857bbfbf69dea590dba9333510fe99c08fe4cba1f2ee716be4c857a6bee659d9",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2288,12 +1942,10 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-02",
       "rows": 68,
-      "sha256": "cbd093a503dd3c7e49e424d58cc039c018d5fdf65c69bda88da12755d89fdda2",
+      "sha256": "b75ea6b4871a7b29de072410b67dda73ac0ca7d1ed5b0d9156164ce4196e8f53",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2301,12 +1953,10 @@
       "first_date": "2026-08-25",
       "last_date": "2026-12-02",
       "rows": 68,
-      "sha256": "4f0cdbbc8eff17d861dae94c81bc6de0161ea8399c4840db0ed21678e8f04e16",
+      "sha256": "4e210176db5b8e2688104023944aa2dc9bed20a66466d433c0d4c3b5af217039",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2314,12 +1964,10 @@
       "first_date": "2026-08-26",
       "last_date": "2026-12-02",
       "rows": 67,
-      "sha256": "6f14634ac4ed4fce507b7c82e5012b2c86f163f8c411ed763f99c5d7ae7b65b2",
+      "sha256": "0c2a6416fc82161aecde8416e737be94b9b0c403e552c89f065124810da72fe1",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2327,12 +1975,10 @@
       "first_date": "2026-08-28",
       "last_date": "2026-12-02",
       "rows": 65,
-      "sha256": "0f250739ac31b602eec710d1680c852b47388bda7d0783e7f698bec302a002ed",
+      "sha256": "19cb1cc5524246cfa7a4be40f96fc89563e6bf00430cc9d059169a99c85ae5c1",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2340,12 +1986,10 @@
       "first_date": "2026-08-31",
       "last_date": "2026-12-02",
       "rows": 64,
-      "sha256": "212de8a2d3c6da0c59c483d1554ce7297aa1380da853eca3b63256cd170ce2ba",
+      "sha256": "0f6e4820fffde1c62e20963ccb25947b1c4a87db5fb05a11fd10498ecd7e023e",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2353,12 +1997,10 @@
       "first_date": "2026-09-01",
       "last_date": "2026-12-02",
       "rows": 63,
-      "sha256": "49aa5da59f7b1db8c1c5546dd31fd1892a1f8a056bb25c79e7412bfa929c48e7",
+      "sha256": "193d32a0b847d5258fad8a932e437870d16e07ecca1c3f84a3fe4fa95abed422",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2366,12 +2008,10 @@
       "first_date": "2026-09-01",
       "last_date": "2026-12-02",
       "rows": 63,
-      "sha256": "b8d033123fdca345693dda6da0fbfb9fd13a943e5ee7fbb914e2e239035422f9",
+      "sha256": "3100a3710884eefea4e6027ca37865b5ae95965b53e5e51a4764d2e8469991b8",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2379,12 +2019,10 @@
       "first_date": "2026-09-01",
       "last_date": "2026-12-02",
       "rows": 63,
-      "sha256": "177ac3026e08be5379c21e40881dfa2825c4c5c01c8e6c0a670a739a5890e1d0",
+      "sha256": "4f8ae731a20d44eea3463bcb90b7304db03a2b9a4fdce975c0070c883d3ee4bf",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2392,12 +2030,10 @@
       "first_date": "2026-09-02",
       "last_date": "2026-12-02",
       "rows": 62,
-      "sha256": "de7246900a1f7cdc9c80ac052fe1b85b742d6ab483e978eb9f27eb01b76b0ec7",
+      "sha256": "dc0e837cc045502c881aa8d56d93a449c024650605023126e89c99d4dd9b261c",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2405,12 +2041,10 @@
       "first_date": "2026-09-03",
       "last_date": "2026-12-02",
       "rows": 61,
-      "sha256": "7190cbda4ae1e212d53a3a9bb56c6310b77b18b19cde6ecccccfdb361cab99ba",
+      "sha256": "bd39ebad473b24f11f4456589572dc098dfba45e23629b8aa982ae1a04dd25af",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2418,12 +2052,10 @@
       "first_date": "2026-09-04",
       "last_date": "2026-12-02",
       "rows": 60,
-      "sha256": "f69068570dadf12e91e44b4a741cef30a7e30b7697fd9619b1bfd9dd641eb415",
+      "sha256": "c16e280bfe3d760461058ab89f8a8f80f6dad6eabdadf43e6600e3e5a4518417",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2431,12 +2063,10 @@
       "first_date": "2026-09-04",
       "last_date": "2026-12-02",
       "rows": 60,
-      "sha256": "e8583ef46c042c1f310f01ed403aa933448faeab3a7c25eecdcfbdb1293e6796",
+      "sha256": "840f74bcb8eef3e70d9cada57d8b160d5c8bdb38c9d5584abab307f126eb4ee3",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2444,12 +2074,10 @@
       "first_date": "2026-09-07",
       "last_date": "2026-12-02",
       "rows": 59,
-      "sha256": "2f23762ee4eba9d21063442b1b862989c142adfdcad910d27cff58c6164fc253",
+      "sha256": "b7837ffced6785443b066c6767015e93bb6b015e464fe2fd604deeb805dd2523",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2457,12 +2085,10 @@
       "first_date": "2026-09-08",
       "last_date": "2026-12-02",
       "rows": 58,
-      "sha256": "c493ccf1fbcdfbb6ba19647c4fd0a0d86eb3ff6ce6d96bf6a3cfa5195e60b553",
+      "sha256": "7412dc55698e7023de8e31f61b4970f26cf5e46589429c9512e0b1c4f78e6a69",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2470,12 +2096,10 @@
       "first_date": "2026-09-08",
       "last_date": "2026-12-02",
       "rows": 58,
-      "sha256": "09b7a1ead11f9e8f8e089b3dd13f7009eaa8f8b668bb7d9110ebd1da43afb229",
+      "sha256": "799505e865a4a1566dafe239be282d83ac4e3f767ea17028b74c37a64d8e5dfc",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2483,12 +2107,10 @@
       "first_date": "2026-09-15",
       "last_date": "2026-12-02",
       "rows": 54,
-      "sha256": "4538a962fa02b7d753dfc513835d5358745c818fc04e694bb5cace76642a0636",
+      "sha256": "a846b8d6c467bb70aa118eefbea45a0bf12d8ce6a24df5e5618a0a7fd5defef3",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2496,12 +2118,10 @@
       "first_date": "2026-09-16",
       "last_date": "2026-12-02",
       "rows": 53,
-      "sha256": "9598f898281c952dc84163e83a50ae41d4670b10eaf4941bc7a5ffdaf5200232",
+      "sha256": "6010e75c39cd8ff85c0c0fa5baed6a6bc9a04862ce4218f68aecde73b709a8e2",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2509,12 +2129,10 @@
       "first_date": "2026-09-16",
       "last_date": "2026-12-02",
       "rows": 53,
-      "sha256": "29b5b45e539e13f6c6e1b54076f90215980ed8ebadf7dd5bc9120f9ae76f096c",
+      "sha256": "952953427ce460962c7eab2bb6865ffb0d9caeb6300421f6a23fa6d229a7004f",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2522,12 +2140,10 @@
       "first_date": "2026-09-16",
       "last_date": "2026-12-02",
       "rows": 53,
-      "sha256": "2439014f7e18f2f4f5384e9d2c0c635e0b76a2481bd4879cc2769251f155371c",
+      "sha256": "99e5704b8a866729a9008a37630a67461ddc492152197994662b81519209ed5c",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2535,12 +2151,10 @@
       "first_date": "2026-09-17",
       "last_date": "2026-12-02",
       "rows": 52,
-      "sha256": "85ea5ceed9e9a34252f796013c5707a1d997d4d71d550915467d0c3b1dcf5902",
+      "sha256": "55bc16424b25542207343d79a1367c0f25c8ad50bc0a821fe1c05f6a4e451975",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2548,12 +2162,10 @@
       "first_date": "2026-09-17",
       "last_date": "2026-12-02",
       "rows": 52,
-      "sha256": "1d805eb241f43e823cb32232aeb6a8fb49426e02939a74c362d5c4665b3020fb",
+      "sha256": "0251333038b2aa4eb08a8729121a3f30182ff2e8931bd3b0b0b65b686da85a23",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2561,12 +2173,10 @@
       "first_date": "2026-09-17",
       "last_date": "2026-12-02",
       "rows": 52,
-      "sha256": "29361529cad1596b7372bb93800060bc49533ca761ca4a839ad0aa3eb94aad8d",
+      "sha256": "8de58ca94c94c486c6605bf474abdb3535f3991d98b1d254495dede3a8acde6f",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2574,12 +2184,10 @@
       "first_date": "2026-09-17",
       "last_date": "2026-12-02",
       "rows": 52,
-      "sha256": "de1265b8460ba57fbc553bee30d9671a86ac7ce49bd31cdc9d929e6ce5dac667",
+      "sha256": "2ff871cfddc362919f4914e05bf98c6a972b15f1b3836de83efbd9c6fd8d8192",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2587,12 +2195,10 @@
       "first_date": "2026-09-17",
       "last_date": "2026-12-02",
       "rows": 52,
-      "sha256": "bde47148076d83d69372a0b21e2f14f9b98c5a60afec72927aaeede3b2fd1974",
+      "sha256": "7508ad9fed2e0398af663170646c9d9728a51a1de8a7730da6662ed0e5a326e5",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2600,12 +2206,10 @@
       "first_date": "2026-09-17",
       "last_date": "2026-12-02",
       "rows": 52,
-      "sha256": "35ee7997ea06e3b9aef17a09a762285fe5223eb8c9e071ead9e9dd209115fed0",
+      "sha256": "c2146fece3e0c44a549352418c2b35f2a7da347089a75db8c089cb64d7d63926",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2613,12 +2217,10 @@
       "first_date": "2026-09-18",
       "last_date": "2026-12-02",
       "rows": 51,
-      "sha256": "5dc155c56eca49b13f3e6e0ed4c586d164fce78cc36a751c11722ddd34449c1f",
+      "sha256": "bf2c9b84f1e906cc5273ed631bcdb23dea8f70a162378655dd7c3d9dbc5f5059",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2626,12 +2228,10 @@
       "first_date": "2026-09-21",
       "last_date": "2026-12-02",
       "rows": 50,
-      "sha256": "07ab38710b504d5065ba355dad947296fdb606447f1cb75abb0baf72356d79c7",
+      "sha256": "cc32c3575a14ed96222ac4cd72e02ad5aca47bf28d9e043212fc1fdca6c6420f",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2639,12 +2239,10 @@
       "first_date": "2026-09-23",
       "last_date": "2026-12-02",
       "rows": 48,
-      "sha256": "9f9a271d18876fb19a9abb2e11a6912024cb4f0bcd230b0825cb70b4fd0b0655",
+      "sha256": "94f0a6ebdcf38713d961b56d12d4429db09e0dfa8da6581ba0685712fb3b7426",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2652,12 +2250,10 @@
       "first_date": "2026-09-23",
       "last_date": "2026-12-02",
       "rows": 48,
-      "sha256": "61fed92cff2ec18e8dd2237bf1f9bf466917312d0eb042b9971636bf3b7d2a68",
+      "sha256": "77ff091f7cdca7a390d33c3ffde2dfc2ed5e374fda9336734d3fcfd3ee2f0ec4",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2665,12 +2261,10 @@
       "first_date": "2026-09-23",
       "last_date": "2026-12-02",
       "rows": 48,
-      "sha256": "763d10f5cd37ed756620857bd0face5ae370e0ec0c63b0d337abd0301bfbf889",
+      "sha256": "2a42044e4a46e0deceb839d07a77e29b73416ac5b5067be16c2f1f01f6b51d95",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2678,12 +2272,10 @@
       "first_date": "2026-09-24",
       "last_date": "2026-12-02",
       "rows": 47,
-      "sha256": "27ac8bf11e41d990366c5ddc05b849cb4a27b1f6b888f604699569ce6c63f6cb",
+      "sha256": "fd9b63ad0cd3b8f3a00059599f5ccd8c74c184438e31c0f18bbb247ed629097f",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2691,12 +2283,10 @@
       "first_date": "2026-09-29",
       "last_date": "2026-12-02",
       "rows": 44,
-      "sha256": "d233134fd6f864bcb38464beafb577db834d9ea2e51da67d2d244a4c9b7594fb",
+      "sha256": "e0be63b528486dfe7a15ff6e63b410babaecf9658e803b88c5204e28ee15aec6",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2704,12 +2294,10 @@
       "first_date": "2026-09-30",
       "last_date": "2026-12-02",
       "rows": 43,
-      "sha256": "cb933f7aaa9791c4df3ad039795b53ab6a5bafc6cf0e338f2277bc8d6f09aa14",
+      "sha256": "e662282ac16c4cab25f75fe13219ac4ccc919e4c2bdf013f04e658a688decfe9",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2717,12 +2305,10 @@
       "first_date": "2026-09-30",
       "last_date": "2026-12-02",
       "rows": 43,
-      "sha256": "bfd538b97d765ba08466b7f1ca58c594af18047431f48ef4501fb027ea6fddab",
+      "sha256": "ef10bba5e1c56f0a026a8c0c289576d07d7be53853abce78929d6fe906c3acc3",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2730,12 +2316,10 @@
       "first_date": "2026-09-30",
       "last_date": "2026-12-02",
       "rows": 43,
-      "sha256": "3dd6cfea32b4ce3d82c4227981048ec4d171661d41df67f073ef9d30248918f9",
+      "sha256": "74d19628770a2b0eb883affd836af2d0c2287823bb0b26fc08a86373547bc7a7",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2743,12 +2327,10 @@
       "first_date": "2026-09-30",
       "last_date": "2026-12-02",
       "rows": 43,
-      "sha256": "b39388df39bc706f640b8b661f13d9a6f3561127d430d5bfda3883d806c44d91",
+      "sha256": "4e1925bf212c947fe51c55f0805ea5e480b8c2f73226d00d527cb7f3df407deb",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2756,12 +2338,10 @@
       "first_date": "2026-10-01",
       "last_date": "2026-12-02",
       "rows": 42,
-      "sha256": "fa37c60ec1168761a3fbb4c9a908f2b146c73b560f032a20cb751461eea44989",
+      "sha256": "973c7453bcbf87ecb11389ac40fd0bb3e46f01e8edb08f2feb873d27c7f81894",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2769,12 +2349,10 @@
       "first_date": "2026-10-01",
       "last_date": "2026-12-02",
       "rows": 42,
-      "sha256": "20dd3bdf4984c18bc78501c46146b3743ef1ce901b6ba8b23d1edc6c7d33eb55",
+      "sha256": "3611278b9ee9c6f830026107440d639628b8602963ac642d3cffaef559968cf6",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2782,12 +2360,10 @@
       "first_date": "2026-10-05",
       "last_date": "2026-12-02",
       "rows": 41,
-      "sha256": "6f967ad607f8106c6764a1006666d0d951cec6caa64b6d5669303094fa24fea0",
+      "sha256": "c50ab38f9aa7e5b5c8a2933fccd439dc7c8cfdc157cd1d0ff3cb059f46755e77",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2795,12 +2371,10 @@
       "first_date": "2026-10-05",
       "last_date": "2026-12-02",
       "rows": 41,
-      "sha256": "291026ce2e7206f7e98ae2676238717efa905f4ff0724c21fcd584257c2c67f9",
+      "sha256": "49649a7bd08faee2beef58a78356a591d9e47a3c3d7b7483d877ac20d972dbb3",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2808,12 +2382,10 @@
       "first_date": "2026-10-05",
       "last_date": "2026-12-02",
       "rows": 41,
-      "sha256": "1d5842fbc37439fe92cea5ecc1ddd2b031583056ed70831454985b8faba7531d",
+      "sha256": "b302db3e40b782aee766ce8aad4a6649ab596bb9e5fb77aef71ca7ad390c3257",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2821,12 +2393,10 @@
       "first_date": "2026-10-05",
       "last_date": "2026-12-02",
       "rows": 41,
-      "sha256": "294ff5ca536cf13446b72aa1b334dcc859d1e7d0f6187bff5c6e8302c0107394",
+      "sha256": "17d16dd374dbf90e82109c6eddbceecf3bce71a8795021bd91a88fe3d267298a",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2834,12 +2404,10 @@
       "first_date": "2026-10-06",
       "last_date": "2026-12-02",
       "rows": 40,
-      "sha256": "3ffe38a9b3c5bcd1336965477c968912e036a4bff75c9c071255624baaf231b1",
+      "sha256": "c46d1030669db90d855f9f0cd389a5d312afae6e19ccaea4d2190bdc589c7ca4",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2847,12 +2415,10 @@
       "first_date": "2026-10-06",
       "last_date": "2026-12-02",
       "rows": 40,
-      "sha256": "7bc1de3868da240265202c2dbf5a2fb850649d331018c28fab17802902ce9a2a",
+      "sha256": "a133c122404473ce9f8971d6b80a6550bc1b3d404284ed658878c886ed2f683c",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2860,12 +2426,10 @@
       "first_date": "2026-10-08",
       "last_date": "2026-12-02",
       "rows": 38,
-      "sha256": "5747cde01ed2d00b53bbe34d6c95810eb203cec7f99f8edb6356648451a817a9",
+      "sha256": "eb58ebc07a6adc46e917b764f5f28a0131ea93c92bf23726d944ea2eab24a1ca",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2873,12 +2437,10 @@
       "first_date": "2026-10-08",
       "last_date": "2026-12-02",
       "rows": 38,
-      "sha256": "b21e63fe497e632d4bc1a30ad3bafc3d8778e9931385eef6345aba6be844c844",
+      "sha256": "5bd75d0aac6ddb363e0faf1607f449790e21372048202bb06b303846725b8a72",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2886,12 +2448,10 @@
       "first_date": "2026-10-21",
       "last_date": "2026-12-02",
       "rows": 30,
-      "sha256": "ec31e0a5c498465cdf927f7613317fb04cbe9f8bf675a1d197412371662ea146",
+      "sha256": "20b632830c5415ceef5236fde5c9d2fd498a6c4651077645bf6096e1d6ac998a",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2899,12 +2459,10 @@
       "first_date": "2026-10-22",
       "last_date": "2026-12-02",
       "rows": 29,
-      "sha256": "7ea999c684dff5ba08749df72aa0b113ca39f0c2ff5f5b370acad069d84e73e9",
+      "sha256": "00b07fce40f570b3d4752253ad4c60c8bfe3d955d7280f7cd4426f899a8d0699",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2912,12 +2470,10 @@
       "first_date": "2026-10-23",
       "last_date": "2026-12-02",
       "rows": 28,
-      "sha256": "8344d0408a752f522afb1bacfc6a6db741a49ef9d421725bfc2a889b8496d332",
+      "sha256": "b051421afd33b86257556b6a6371543b1d8929d3c0d6fac09e4f554ad5509626",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2925,12 +2481,10 @@
       "first_date": "2026-10-23",
       "last_date": "2026-12-02",
       "rows": 28,
-      "sha256": "38301f4629dd19309c4cf4bd9c4468c23faecb1f70c2aa45b23276f481bad7ce",
+      "sha256": "c9a265bf899af2affee6f83b401767a75a44f97a1fb939cd1f4a71b376a67504",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2938,12 +2492,10 @@
       "first_date": "2026-10-23",
       "last_date": "2026-12-02",
       "rows": 28,
-      "sha256": "9c6e01456e18836a9be9ae2cec9b3fed2bab99564fd1bc63b2aa6b3e9def69d3",
+      "sha256": "83cf7ef5fba8eda38d5a7f3ea5cd2c57c56e95d73c3388313c4170ff5dd9aa93",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2951,12 +2503,10 @@
       "first_date": "2026-10-23",
       "last_date": "2026-12-02",
       "rows": 28,
-      "sha256": "2997668a688cd7d622c54583b32cb7bd95a6aa42e08e2760d7a50ea5247c6675",
+      "sha256": "472b89f9c1eb56aacc309c2446741720c3695e951ceed36b0c72cb546166cfde",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2964,12 +2514,10 @@
       "first_date": "2026-10-28",
       "last_date": "2026-12-02",
       "rows": 25,
-      "sha256": "d3956f67f92ca7d288daf9e79293b84972f2f14c8561b96e54a60deb09bf44ca",
+      "sha256": "d8d6425c44999eb070bd03123696f1fa060121ab0a58d6fdd3c3bdb444160c32",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2977,12 +2525,10 @@
       "first_date": "2026-10-28",
       "last_date": "2026-12-02",
       "rows": 25,
-      "sha256": "a027012554e84b9e14d9db339d6ba8f16fdb646d92061d9905fec3371338ac61",
+      "sha256": "a687ba283410a2f0737567e4695d49caff1a3b711f072ff0bc8446ef4df29b59",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -2990,12 +2536,10 @@
       "first_date": "2026-11-02",
       "last_date": "2026-12-02",
       "rows": 22,
-      "sha256": "48b52791a0478617e0c6d90f17195fef2b65532ec0336f7d4e03e4aac4d330b5",
+      "sha256": "9cbf22b83db488d4f66d8e9ffd440a4edb958146545c5f7c83117b9ed9a06add",
       "status": "WAITING",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-02"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     },
@@ -3013,19 +2557,14 @@
   },
   "last_report": {
     "sessions_added": [
-      "2026-12-02"
+      "2026-12-02 (NSE replaced Yahoo fallback)"
     ],
-    "fallback": [
-      "2026-12-02 all stocks (no NSE bhavcopy)"
-    ],
+    "fallback": [],
     "held": {},
     "rebased": {},
     "no_row": {},
     "errors": {},
-    "promoted": [
-      "ESDS.NS",
-      "PRIORITY.NS"
-    ],
+    "promoted": [],
     "missing_files": []
   }
 }
