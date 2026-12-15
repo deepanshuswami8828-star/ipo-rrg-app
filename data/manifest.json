@@ -26,12 +26,12 @@
     "last_session": "2026-11-03"
   },
   "last_attempt": {
-    "time": "2026-12-15T17:03:43.573048+05:30",
+    "time": "2026-12-15T17:35:06.225743+05:30",
     "result": "SUCCESS",
-    "message": "added 2026-12-15; 228 stocks; fallback 1; held 0; errors 0; promoted 1"
+    "message": "added 2026-12-15 (NSE replaced Yahoo fallback); 228 stocks; fallback 0; held 0; errors 0; promoted 0"
   },
-  "version_id": "v20261215_170343",
-  "updated_at": "2026-12-15T17:03:43.573048+05:30",
+  "version_id": "v20261215_173506",
+  "updated_at": "2026-12-15T17:35:06.225743+05:30",
   "status": "SUCCESS",
   "provider": "NSE official (daily bhavcopy + index close file); Yahoo Finance only as a marked fallback",
   "tickers": {
@@ -2547,30 +2547,24 @@
       "first_date": "2024-06-03",
       "last_date": "2026-12-15",
       "rows": 630,
-      "sha256": "386d195c379a7013c677692b54fa692c61b119ba4879a9d087c29b7a7d3acf95",
+      "sha256": "d9e1f0f04e34835782e57636a2b5c74b6974750ae725192d731d648074817d1e",
       "status": "VALID",
       "held": null,
-      "yahoo_fallback_days": [
-        "2026-12-15"
-      ],
+      "yahoo_fallback_days": [],
       "flagged_moves": [],
       "warnings": []
     }
   },
   "last_report": {
     "sessions_added": [
-      "2026-12-15"
+      "2026-12-15 (NSE replaced Yahoo fallback)"
     ],
-    "fallback": [
-      "2026-12-15 NIFTY 50"
-    ],
+    "fallback": [],
     "held": {},
     "rebased": {},
     "no_row": {},
     "errors": {},
-    "promoted": [
-      "VEEGALAND.NS"
-    ],
+    "promoted": [],
     "missing_files": []
   }
 }
